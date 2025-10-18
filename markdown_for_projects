@@ -1,0 +1,20 @@
+## **standard structure:**
+
+| Section                    | Purpose                           |
+| -------------------------- | --------------------------------- |
+| **1. Title & Description** | What your project does            |
+| **2. Demo / Screenshot**   | (Optional) quick visual of result |
+| **3. Features**            | Short bullet list                 |
+| **4. Installation**        | Commands to run the project       |
+| **5. Usage**               | How to use the app                |
+| **6. Technologies Used**   | HTML, CSS, JS, React, etc.        |
+| **7. Contributing**        | How others can help               |
+| **8. License**             | (if needed)                       |
+
+## What you have to do..?
+
+- Document each and every step
+
+- Keep a separate chat with chatGPT and have conversations with it on the project you're working.
+
+- At final stage, give it a prompt with the structure given above to fit the project activities in this template.
